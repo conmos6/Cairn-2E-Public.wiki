@@ -89,13 +89,13 @@ The mutation may have survived the cure.
 
 **11th Suncrest**
 
-The first episode occurred tonight.
+The first episode occurred last night.
 
 Clara suffered severe convulsions and nearly tore apart half the laboratory.
 
 Afterward, she asked me to lock her away.
 
-I converted the cellar into a containment chamber.
+I converted the experimentation room into a containment chamber.
 
 She entered willingly.
 
@@ -141,9 +141,7 @@ In theory.
 
 The vial sits before me now.
 
-Below, in the containment cell, Clara continues to transform.
-
-I can hear her through the floor.
+I can hear it, through that door to my left, Clara continues to transform.
 
 If this works, I get my wife back.
 
