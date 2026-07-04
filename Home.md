@@ -1,1 +1,1 @@
-Welcome to the Cairn-2E-Public wiki!
+This wiki will be slowly built up as we investigate the world of Cairn. 
